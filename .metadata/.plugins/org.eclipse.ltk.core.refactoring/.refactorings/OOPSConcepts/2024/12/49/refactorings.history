@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move source folder &apos;src&apos; to &apos;OOPsConcept&apos;&#x0D;&#x0A;- Original project: &apos;OOPSConcepts&apos;&#x0D;&#x0A;- Destination element: &apos;OOPsConcept&apos;&#x0D;&#x0A;- Original element: &apos;OOPSConcepts/src&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move source folder" destination="=OOPsConcept" element1="/src" flags="6" id="org.eclipse.jdt.ui.move" policy="org.eclipse.jdt.ui.moveRoots" roots="1" stamp="1733394652912" version="1.0"/>
+</session>

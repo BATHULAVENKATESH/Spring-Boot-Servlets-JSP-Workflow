@@ -1,0 +1,11 @@
+INDEX VERSION 1.134+C:\Users\bathu\workspaces\corejavaworkspace\.metadata\.plugins\org.eclipse.jdt.core
+2624571656.index
+168149988.index
+730056033.index
+1865797976.index
+2083218709.index
+1004518730.index
+3253046693.index
+330950673.index
+3003712707.index
+3413270776.index

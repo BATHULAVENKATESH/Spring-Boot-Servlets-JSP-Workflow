@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Venkatesh Bathula</title>
+</head>
+<body>
+<p>Venkatesh Virat</p>
+
+<form name="register" method="post" onsubmit="return verify()" action="registration">
+
+  <input type="text" name="stdid" id="stdid" placeholder="enter stdid">
+   <input type="text" name="firstname" id="firstname" placeholder="FIRST_NAME">
+   
+  <button type="submit">SUBMIT</button>
+  <p id="fnerror"></p>
+</form>
+
+<script>
+function verify() {
+  let firstname = document.getElementById("firstname").value; // Use `value` to get the input value
+ // let marks = document.getElementById("marks").value;
+  if (firstname == "") { // Check for empty input
+    document.getElementById("fnerror").innerHTML = "Error: Please enter valid values.";
+    document.getElementById("fnerror").style.color = "red";
+    return false; // Prevent form submission
+  }
+  
+  document.getElementById("fnerror").innerHTML = ""; // Clear the error if input is valid
+  return true; // Allow form submission
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+INDEX VERSION 1.4+C:\Users\bathu\workspaces\corejavaworkspace\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+4012942258.index
+3433423761.index
+3253046693.index
+1955916990.index
+2827637745.index

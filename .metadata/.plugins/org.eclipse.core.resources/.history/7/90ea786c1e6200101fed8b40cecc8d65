@@ -1,0 +1,27 @@
+package com.patterns;
+
+public class Pattern12 {
+
+	public static void main(String[] args) {
+		/*
+		 * * * * *
+		 */
+
+		          int i = 0;
+			for (int space = 0; space < n - i; space++) {
+                 
+				if(i<=3)
+				space = 9;
+				System.out.print(" ");
+				i++
+
+			}
+			
+
+			
+
+		}
+
+	}
+
+}

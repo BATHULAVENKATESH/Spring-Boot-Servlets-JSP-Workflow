@@ -1,0 +1,41 @@
+package com.patterns;
+
+public class PatternTenth {
+
+	public static void main(String[] args) {
+		/* 1 2 3 4 5 
+		 * 10 9 8 7 6
+		 * 11 12 13 14 15
+		 * 20 19 18 17 16
+		 * 21 22 23 24 25
+		 */
+
+		for (int i = 0; i <= 5; i++) {
+
+			for (int j = 1; j < 5 * 5; j++) {
+
+				if (i % 2 != 0) {
+
+					for (int k = j; k <= 5; k++) {
+
+						System.out.print(k);
+					}
+					System.out.println();
+				}
+				else {
+					
+					for(int L=j;L<=5;L++) {
+						
+						System.out.print(L);
+					}
+					
+					System.out.println();
+				}
+				System.out.println();
+			}
+			System.out.println();
+		}
+
+	}
+
+}

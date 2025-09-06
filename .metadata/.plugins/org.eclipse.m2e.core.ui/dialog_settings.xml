@@ -2,6 +2,7 @@
 <section name="Workbench">
 	<section name="MavenProjectWizardLocationPage">
 		<list key="location">
+<<<<<<< HEAD
 			<item value="C:\Users\bathu\workspaces\AdvanceJava\hospital\src\main\java"/>
 			<item value="C:\Users\bathu\workspaces\AdvanceJava"/>
 			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringExmple1"/>
@@ -12,6 +13,10 @@
 			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringhelloApp02"/>
 			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringhelloApp02\target\pom.xml"/>
 			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringHelloApp01"/>
+=======
+			<item value="C:\Users\bathu\workspaces\corejavaworkspace"/>
+			<item value="C:\Users\bathu\workspaces\corejavaworkspace\webApp1\src\main\java\com\vcube\controller\LoginController.java"/>
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
 		</list>
 		<list key="projectNameTemplate">
 			<item value="[artifactId]"/>
@@ -35,6 +40,7 @@
 	</section>
 	<section name="Maven2ProjectWizardArchifactPage">
 		<list key="package">
+<<<<<<< HEAD
 			<item value="com.AdvanceJava.hospital_manage"/>
 			<item value="com.AdvanceJava.com.Hospital_Project"/>
 			<item value="com.AdvanceJava.springExp1"/>
@@ -67,6 +73,16 @@
 			<item value="spmvcapp01"/>
 			<item value="SpringMVCApp01"/>
 			<item value="SpringAllo01"/>
+=======
+			<item value="com.hospital"/>
+		</list>
+		<list key="groupId">
+			<item value="com.hospital"/>
+		</list>
+		<list key="artifactId">
+			<item value="Hospital_System_2"/>
+			<item value="Hospital_System"/>
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
 		</list>
 		<list key="projectNameTemplate">
 			<item value="[artifactId]"/>
@@ -99,6 +115,7 @@
 			<item value="0.0.1-SNAPSHOT"/>
 		</list>
 	</section>
+<<<<<<< HEAD
 	<section name="org.eclipse.m2e.core.ui.internal.wizards.CustomArchetypeDialog">
 	</section>
 	<section name="org.eclipse.m2e.core.pom.overview">
@@ -115,6 +132,12 @@
 			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringBootApp03"/>
 			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringBootApp02"/>
 			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringBootApp01"/>
+=======
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Spring\springboot1234"/>
+			<item value="C:\Spring\Springboot"/>
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
 		</list>
 		<list key="projectNameTemplate">
 			<item value="[artifactId]"/>
@@ -125,4 +148,11 @@
 			<item value="[name]"/>
 		</list>
 	</section>
+<<<<<<< HEAD
+=======
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
 </section>

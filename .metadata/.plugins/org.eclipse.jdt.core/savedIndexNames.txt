@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 INDEX VERSION 1.134+C:\Users\bathu\workspaces\AdvanceJava\.metadata\.plugins\org.eclipse.jdt.core
 3803846558.index
 603809661.index
@@ -175,3 +176,16 @@ INDEX VERSION 1.134+C:\Users\bathu\workspaces\AdvanceJava\.metadata\.plugins\org
 1772622301.index
 4233655426.index
 3662220337.index
+=======
+INDEX VERSION 1.134+C:\Users\bathu\workspaces\corejavaworkspace\.metadata\.plugins\org.eclipse.jdt.core
+2624571656.index
+168149988.index
+730056033.index
+1865797976.index
+2083218709.index
+1004518730.index
+3253046693.index
+330950673.index
+3003712707.index
+3413270776.index
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7

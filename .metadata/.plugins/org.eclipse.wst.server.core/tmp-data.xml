@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <temp-directories>
+<<<<<<< HEAD
   <temp-directory age="0" key="apache-tomcat-10.1.19 at localhost" path="tmp0" recycle="false"/>
+=======
+  <temp-directory age="0" key="Tomcat v10.1 Server at localhost" path="tmp0" recycle="false"/>
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
 </temp-directories>

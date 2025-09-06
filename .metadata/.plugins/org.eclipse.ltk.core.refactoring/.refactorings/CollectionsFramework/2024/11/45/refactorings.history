@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.Collections.MapInterface&apos; to &apos;MapwithHashMap&apos;&#x0D;&#x0A;- Original project: &apos;CollectionsFramework&apos;&#x0D;&#x0A;- Original element: &apos;com.Collections.MapInterface&apos;&#x0D;&#x0A;- Renamed element: &apos;com.Collections.MapwithHashMap&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;MapInterface&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com.Collections{MapInterface.java[MapInterface" matchStrategy="1" name="MapwithHashMap" qualified="false" references="true" similarDeclarations="false" stamp="1730810055910" textual="false" version="1.0"/>
+</session>

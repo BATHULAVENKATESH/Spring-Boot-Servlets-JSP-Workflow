@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <dirs>
+<<<<<<< HEAD
+=======
+    <entry loc="C:\Program Files\Java\jdk-22" stamp="1721028738625"/>
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
     <entry loc="C:\Program Files\Java\jdk-21" stamp="1733385593288"/>
 </dirs>

@@ -17,13 +17,24 @@
 --><!-- Note:  A "Server" is not itself a "Container", so you may not
      define subcomponents such as "Valves" at this level.
      Documentation at /docs/config/server.html
+<<<<<<< HEAD
  --><Server port="8005" shutdown="SHUTDOWN">
+=======
+ --><Server port="1" shutdown="SHUTDOWN">
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
   <Listener className="org.apache.catalina.startup.VersionLoggerListener"/>
   <!-- Security listener. Documentation at /docs/config/listeners.html
   <Listener className="org.apache.catalina.security.SecurityListener" />
   -->
+<<<<<<< HEAD
   <!-- APR library loader. Documentation at /docs/apr.html -->
   <Listener SSLEngine="on" className="org.apache.catalina.core.AprLifecycleListener"/>
+=======
+  <!-- OpenSSL support using Tomcat Native -->
+  <Listener className="org.apache.catalina.core.AprLifecycleListener"/>
+  <!-- OpenSSL support using FFM API from Java 22 -->
+  <!-- <Listener className="org.apache.catalina.core.OpenSSLLifecycleListener" /> -->
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
   <!-- Prevent memory leaks due to use of particular java/javax APIs-->
   <Listener className="org.apache.catalina.core.JreMemoryLeakPreventionListener"/>
   <Listener className="org.apache.catalina.mbeans.GlobalResourcesLifecycleListener"/>
@@ -57,6 +68,7 @@
          and responses are returned. Documentation at :
          HTTP Connector: /docs/config/http.html
          AJP  Connector: /docs/config/ajp.html
+<<<<<<< HEAD
          Define a non-SSL/TLS HTTP/1.1 Connector on port 8080
     -->
     <Connector connectionTimeout="20000" maxParameterCount="1000" port="8080" protocol="HTTP/1.1" redirectPort="8443"/>
@@ -64,6 +76,15 @@
     <!--
     <Connector executor="tomcatThreadPool"
                port="8080" protocol="HTTP/1.1"
+=======
+         Define a non-SSL/TLS HTTP/1.1 Connector on port 9095
+    -->
+    <Connector connectionTimeout="20000" maxParameterCount="1000" port="9045" protocol="HTTP/1.1" redirectPort="8443"/>
+    <!-- A "Connector" using the shared thread pool-->
+    <!--
+    <Connector executor="tomcatThreadPool"
+               port="9095" protocol="HTTP/1.1"
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
                connectionTimeout="20000"
                redirectPort="8443"
                maxParameterCount="1000"
@@ -84,7 +105,11 @@
         <UpgradeProtocol className="org.apache.coyote.http2.Http2Protocol" />
         <SSLHostConfig>
             <Certificate certificateKeystoreFile="conf/localhost-rsa.jks"
+<<<<<<< HEAD
                          type="RSA" />
+=======
+                         certificateKeystorePassword="changeit" type="RSA" />
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
         </SSLHostConfig>
     </Connector>
     -->
@@ -140,7 +165,11 @@
              Note: The pattern used is equivalent to using pattern="common" -->
         <Valve className="org.apache.catalina.valves.AccessLogValve" directory="logs" pattern="%h %l %u %t &quot;%r&quot; %s %b" prefix="localhost_access_log" suffix=".txt"/>
 
+<<<<<<< HEAD
       <Context docBase="C:\Users\bathu\workspaces\AdvanceJava\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps\ROOT" path="" reloadable="false"/><Context docBase="C:\Users\bathu\workspaces\AdvanceJava\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps\hospital" path="/hospital" reloadable="true" source="org.eclipse.jst.jee.server:hospital"/></Host>
+=======
+      <Context docBase="C:\Users\bathu\workspaces\corejavaworkspace\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps\ROOT" path="" reloadable="false"/><Context docBase="C:\Users\bathu\workspaces\corejavaworkspace\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps\Hospital_Management" path="/Hospital_Management" reloadable="true" source="org.eclipse.jst.jee.server:Hospital_Management"/></Host>
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
     </Engine>
   </Service>
 </Server>

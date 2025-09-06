@@ -6,16 +6,30 @@
 		<item key="wholeword" value="false"/>
 		<item key="incremental" value="false"/>
 		<item key="isRegEx" value="false"/>
+<<<<<<< HEAD
 		<list key="findhistory">
+=======
+		<item key="selection" value=" --&gt;"/>
+		<list key="findhistory">
+			<item value=" --&gt;"/>
+			<item value=" &lt;ul class=&quot;dropdown-menu&quot; aria-labelledby=&quot;navbarDropdown&quot;&gt;"/>
+			<item value="public static void main(String[] args) {"/>
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
 		</list>
 		<list key="replacehistory">
 		</list>
 	</section>
 	<section name="org.eclipse.ui.texteditor.FindReplaceDialog_dialogBounds">
 		<item key="DIALOG_X_ORIGIN" value="716"/>
+<<<<<<< HEAD
 		<item key="DIALOG_Y_ORIGIN" value="167"/>
 		<item key="DIALOG_WIDTH" value="511"/>
 		<item key="DIALOG_HEIGHT" value="523"/>
+=======
+		<item key="DIALOG_Y_ORIGIN" value="159"/>
+		<item key="DIALOG_WIDTH" value="511"/>
+		<item key="DIALOG_HEIGHT" value="531"/>
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
 		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-18|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
 	</section>
 </section>

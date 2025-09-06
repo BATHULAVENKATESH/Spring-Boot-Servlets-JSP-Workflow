@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <section name="Workbench">
+<<<<<<< HEAD
 	<section name="org.eclipse.jdt.debug.ui.MAIN_METHOD_SELECTION_DIALOG">
 		<item key="ShowStatusLine" value="true"/>
 		<item key="History" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;&#x0D;&#x0A;&lt;History&gt;&#x0D;&#x0A;&lt;historyRootNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=SpringAllo01/src\/main\/java&amp;lt;com.AdvanceJava.SpringAllo01{App.java[App&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=SpringBootApp01/src\/main\/java&amp;lt;com.AdvanceJava.SpringBootApp01{SpringBootApp01Application.java[SpringBootApp01Application&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=SpringBootApp02/src\/main\/java&amp;lt;com.AdvanceJava.SpringBootApp02{SpringBootApp02Application.java[SpringBootApp02Application&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=SpringBootApp03/src\/main\/java&amp;lt;com.AdvanceJava.SpringBootApp03{SpringBootApp03Application.java[SpringBootApp03Application&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=SpringBootExmple01/src\/main\/java&amp;lt;com.AdvanceJava.SpringBootExmple01{SpringBootExmple01Application.java[SpringBootExmple01Application&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=SpringWithoutJPAApp01/src\/main\/java&amp;lt;com.AdvanceJava.SpringWithoutJPAApp01{SpringWithoutJpaApp01Application.java[SpringWithoutJpaApp01Application&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=springJpaapp01/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&amp;lt;com.spring.springJpaapp01{SpringJpaapp01Application.java[SpringJpaapp01Application&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=springbootwiththymeleafapp01/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&amp;lt;com.example.springbootwiththymeleafapp01{Springbootwiththymeleafapp01Application.java[Springbootwiththymeleafapp01Application&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=SpringBootMircoApp01/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&amp;lt;com.example.SpringBootMircoApp01{SpringBootMircoApp01Application.java[SpringBootMircoApp01Application&lt;/infoNode&gt;&#x0D;&#x0A;&lt;/historyRootNode&gt;&#x0D;&#x0A;&lt;/History&gt;"/>
+=======
+	<item key="org.eclipse.jdt.debug.ui.jre_preference_page_context.columnWidth0" value="112"/>
+	<item key="org.eclipse.jdt.debug.ui.jre_preference_page_context.columnWidth1" value="242"/>
+	<item key="org.eclipse.jdt.debug.ui.jre_preference_page_context.columnWidth2" value="118"/>
+	<item key="org.eclipse.jdt.debug.ui.jre_preference_page_context.sortColumn" value="1"/>
+	<section name="org.eclipse.jdt.debug.ui.MAIN_METHOD_SELECTION_DIALOG">
+		<item key="ShowStatusLine" value="true"/>
+		<item key="History" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;&#x0D;&#x0A;&lt;History&gt;&#x0D;&#x0A;&lt;historyRootNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=languagefundamentals/src&amp;lt;com.Constructors{ConstructorChaining.java[ConstructorChain&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=AccessModifiers/src&amp;lt;com.AccessModifierDemo{ProtectedAccessClass.java[ProtectedAccessClass&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=AccessModifiersInjava/src&amp;lt;com.AccessModifierDemo{DefaultAccessClass.java[DefaultAccessClass&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=springboot1234/src\/main\/java&amp;lt;com.springbootApp128.springboot1234{Springboot1234Application.java[Springboot1234Application&lt;/infoNode&gt;&#x0D;&#x0A;&lt;/historyRootNode&gt;&#x0D;&#x0A;&lt;/History&gt;"/>
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
 		<section name="DialogBoundsSettings">
 			<item key="DIALOG_HEIGHT" value="500"/>
 			<item key="DIALOG_WIDTH" value="600"/>
@@ -11,4 +21,15 @@
 			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-18|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
 		</section>
 	</section>
+<<<<<<< HEAD
+=======
+	<section name="expressionHistory">
+	</section>
+	<section name="org.eclipse.jdt.internal.debug.ui.ExpressionInformationControlCreator$ExpressionInformationControl">
+		<item key="WIDTH" value="1020"/>
+		<item key="HEIGHT" value="320"/>
+		<item key="SashWeightTree" value="500"/>
+		<item key="SashWeightDetails" value="500"/>
+	</section>
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
 </section>

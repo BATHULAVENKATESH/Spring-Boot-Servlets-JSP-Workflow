@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <publish-info>
+<<<<<<< HEAD
   <server id="apache-tomcat-10.1.19 at localhost" path="publish0.dat"/>
+=======
+  <server id="Tomcat v10.1 Server at localhost" path="publish1.dat"/>
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
 </publish-info>

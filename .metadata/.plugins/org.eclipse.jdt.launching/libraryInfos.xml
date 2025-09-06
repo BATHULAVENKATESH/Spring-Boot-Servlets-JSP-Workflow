@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <libraryInfos>
+<<<<<<< HEAD
+=======
+    <libraryInfo home="C:\Program Files\Java\jdk-22" version="22.0.1"/>
+>>>>>>> 361e2e86b3e873b934e3e83f10ba9d91a68d87b7
     <libraryInfo home="C:\Program Files\Java\jdk-21" version="21.0.5"/>
 </libraryInfos>

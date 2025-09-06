@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\hospital\src\main\java"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringExmple1"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringBootApp03\src\main\java\com\AdvanceJava\SpringBootApp03\model\Student.java"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\Servers2"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringAllo01\src\main\java\beans.xml"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringHello01"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringhelloApp02"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringhelloApp02\target\pom.xml"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringHelloApp01"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="com.AdvanceJava.hospital_manage"/>
+			<item value="com.AdvanceJava.com.Hospital_Project"/>
+			<item value="com.AdvanceJava.springExp1"/>
+			<item value="com.AdvanceJava.SpringExmple1"/>
+			<item value="com.AdvanceJava.SpringExple01"/>
+			<item value="com.AdvanceJava.springjdbcapp01"/>
+			<item value="com.AdvanceJava.mvc"/>
+			<item value="com.AdvanceJava.springmvcapp02"/>
+			<item value="com.AdvanceJava.springmvcapp01"/>
+			<item value="com.AdvanceJava.springmvc"/>
+			<item value="com.AdvanceJava"/>
+			<item value="com.AdvanceJava.spmvcapp01"/>
+			<item value="com.AdvanceJava.SpringMVCApp01"/>
+			<item value="com.AdvanceJava.SpringAllo01"/>
+		</list>
+		<list key="groupId">
+			<item value="com.AdvanceJava"/>
+		</list>
+		<list key="artifactId">
+			<item value="hospital_manage"/>
+			<item value="com.Hospital_Project"/>
+			<item value="springExp1"/>
+			<item value="SpringExmple1"/>
+			<item value="SpringExple01"/>
+			<item value="springjdbcapp01"/>
+			<item value="mvc"/>
+			<item value="springmvcapp02"/>
+			<item value="springmvcapp01"/>
+			<item value="springmvc"/>
+			<item value="spmvcapp01"/>
+			<item value="SpringMVCApp01"/>
+			<item value="SpringAllo01"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.ui.internal.wizards.CustomArchetypeDialog">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringBootMircoApp01"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\springbootwiththymeleafapp01"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\springJpaapp01"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringWithoutJPAApp01"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringBootExmple01"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringBootApp03"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringBootApp02"/>
+			<item value="C:\Users\bathu\workspaces\AdvanceJava\SpringBootApp01"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>

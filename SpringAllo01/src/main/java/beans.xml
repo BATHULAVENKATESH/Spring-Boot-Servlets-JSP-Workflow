@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/context
+           https://www.springframework.org/schema/context/spring-context.xsd">
+     
+        <!-- Bean for Employee 1 -->
+    <bean id="emp1" class="com.AdvanceJava.SpringAllo01.Employee">
+        <property name="eid" value="123"></property>
+        <property name="empName" value="Venkatesh"></property>
+    </bean>
+    
+    <!-- Bean for Employee 2 -->
+    <bean id="emp2" class="com.AdvanceJava.SpringAllo01.Employee">
+        <property name="eid" value="122"></property>
+        <property name="empName" value="Suresh"></property>
+    </bean>
+    
+    <!-- Bean for Employee 3 -->
+    
+    <bean id="emp3" class="com.AdvanceJava.SpringAllo01.Employee">
+        <property name="eid" value="112"></property>
+        <property name="empName" value="Harish"></property>
+    </bean>
+    
+    
+    <!--two args constructor injection -->
+    <bean id="emp4" class="com.AdvanceJava.SpringAllo01.Employee">
+       <constructor-arg index="0" value="178"></constructor-arg>
+         <constructor-arg index="1" value="Umesh"></constructor-arg>
+    </bean>
+    
+        
+    <!--one args constructor injection -->
+    <bean id="emp5" class="com.AdvanceJava.SpringAllo01.Employee">
+       <constructor-arg index="0" value="188" type="int"></constructor-arg>
+    </bean>
+    
+</beans>
+

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Delete resource &apos;springExp1&apos;" deleteContents="true" description="Delete resource &apos;springExp1&apos;" element1="/springExp1" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1743569935113"/>&#x0A;<refactoring comment="Delete resource &apos;GarbageCollector&apos;" deleteContents="false" description="Delete resource &apos;GarbageCollector&apos;" element1="/GarbageCollector" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1743755367122"/>
+</session>
